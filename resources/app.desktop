@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Cosmic Rest
+Comment=A simple REST client
+Type=Application
+Icon=com.github.odevsa.cosmic-rest
+Exec=cosmic-rest %F
+Terminal=false
+StartupNotify=true
+Categories=COSMIC
+Keywords=COSMIC
+MimeType=
